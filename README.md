@@ -1,7 +1,28 @@
 # Living Memories
 
-React and Vite photo album with optional Spotify embed.
+A React and Vite personal photo album with a persistent Spotify playlist.
 
-Run `npm install`, `npm run dev` and `npm run build` (Node 20 recommended).
+## Start
 
-Add photos under public/images and configure album.photos in src/main.jsx with objects containing src, alt and caption. Replace album.spotify with an official Spotify track, album or playlist URL. Playback requires visitor interaction and may be restricted by Spotify/browser policies. Do not commit private photos to a public repository. The current design uses placeholders.
+Use Node.js 20 or newer.
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run preview
+```
+
+## Add photographs
+
+Put your own optimized JPG or WebP files in public/images. Edit album.photos in src/main.jsx:
+
+```js
+{src: import.meta.env.BASE_URL + 'images/first-day.webp', alt: 'Two people walking on the beach', caption: 'Our first adventure', chapter: 'The beginning'}
+```
+
+Supported chapters are The beginning, The little things, Where we went, and Always and forever. Add as many photos as you like. The gallery and lightbox populate automatically.
+
+The Spotify playlist is already configured. Playback requires visitor interaction and may be restricted by Spotify or browser policies.
+
+Do not upload private photographs to a public repository unless you intend them to be publicly accessible. No personal photographs are bundled. Build and browser playback should be verified locally before publishing.
